@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Gửi Anh 💙</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fdf6f8;
+      text-align: center;
+      padding: 20px;
+    }
+    .gift {
+      border: 2px dashed #f08cae;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 500px;
+      background: white;
+    }
+    video {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>💌 Những Món Quà Gửi Anh</h1>
+<p>Mỗi ô là một điều em muốn nói 💙</p>
+
+<div class="gift">
+  <h2>🎁 Ngày 1</h2>
+  <p>Em nhớ anh.</p>
+  <video controls>
+    <source src="video1.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="gift">
+  <h2>🎁 Ngày 2</h2>
+  <p>Hôm nay anh có mệt không?</p>
+  <video controls>
+    <source src="video2.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="gift">
+  <h2>🎁 Ngày 3</h2>
+  <p>Cố lên nha, em luôn ở đây.</p>
+  <video controls>
+    <source src="video3.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="gift">
+  <h2>🎁 Ngày 4</h2>
+  <p>Mỗi ngày trôi qua là gần gặp nhau hơn.</p>
+  <video controls>
+    <source src="video4.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="gift">
+  <h2>🎁 Ngày
